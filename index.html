@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 
-<html lang="es">
+<html lang="ja">
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Patrones de comunicación difíciles | Español・日本語</title>
+<title>対人場面の会話パターンと対処法 | 日本語</title>
 <style>
 :root{color-scheme:dark;--bg:#0b0d10;--panel:#12161c;--panel2:#171c23;--line:#2a313b;--text:#eef2f7;--muted:#aab4c0;--accent:#79b8ff;--good:#9fe3c3;--warn:#ffcb6b;--bad:#ff8f8f;--purple:#c9a7ff}
 *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(circle at 12% 0%,rgba(121,184,255,.08),transparent 25rem),var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic UI","Yu Gothic","Noto Sans JP","Segoe UI",sans-serif;line-height:1.72}
@@ -276,9 +276,9 @@ html, body { width:100%; max-width:100%; overflow-x:clip; }
 </head>
 <body><div aria-label="Idioma / 言語" class="language-toolbar" role="group">
 <span class="language-caption">Idioma / 言語</span>
-<button aria-pressed="true" class="lang-choice is-active" data-switch-lang="es" type="button">Español</button>
-<button aria-pressed="false" class="lang-choice" data-switch-lang="ja" type="button">日本語</button>
-</div><div class="wrap lang-panel" id="panel-es" lang="es">
+<button aria-pressed="false" class="lang-choice" data-switch-lang="es" type="button">Español</button>
+<button aria-pressed="true" class="lang-choice is-active" data-switch-lang="ja" type="button">日本語</button>
+</div><div class="wrap lang-panel" hidden="" id="panel-es" lang="es">
 <section class="hero">
 <h1>Patrones de comunicación difíciles y formas de responder</h1>
 <p class="lead">Guía práctica para reconocer desvíos, presiones y cambios de tema en conversaciones tensas, con ejemplos, comparaciones y respuestas breves.</p>
@@ -526,7 +526,7 @@ html, body { width:100%; max-width:100%; overflow-x:clip; }
 <section class="ref"><b>Fuentes y aclaraciones:</b>
 Los nombres metafóricos de «movimientos de sumo» son etiquetas pedagógicas; no son categorías clínicas oficiales. BIFF (Brief, Informative, Friendly, Firm) y JADE (Justify, Argue, Defend, Overexplain) se presentan en Randi Kreger, Christine Adamec y Daniel S. Lobel, <i>Stop Walking on Eggshells for Parents</i>, cap. 7. Para gaslighting, proyección, triangulación, campañas de desprestigio, gray rock, hoovering, love bombing e ira narcisista, véase Julie L. Hall, <i>The Narcissist in Your Life</i>. Sobre límites y acciones, véase Margalis Fjelstad, <i>Stop Caretaking the Borderline or Narcissist</i>, cap. 16; sobre pausas y límites, Wendy T. Behary, <i>Disarming the Narcissist</i>, cap. 7. Para las conversaciones circulares, también Shahida Arabi, <i>Becoming the Narcissist’s Nightmare</i>.
 <br/><span class="muted">Hombre de paja, whataboutism, mover la meta y DARVO no aparecen necesariamente con los mismos nombres o clasificaciones en todos estos libros. Esta guía sirve para analizar conversaciones y fijar límites; no permite diagnosticar a nadie a partir de una conducta aislada.</span></section>
-</div><div class="wrap lang-panel" hidden="" id="panel-ja" lang="ja">
+</div><div class="wrap lang-panel" id="panel-ja" lang="ja">
 <section class="hero">
 <h1>高葛藤な対人場面でみられる操作パターンと防御法</h1>
 <p class="lead">高葛藤になりやすい会話や、境界を越えるやり取りを、典型例・仕組み・対処法に分けて見やすく整理しています。</p>
@@ -787,6 +787,6 @@ Los nombres metafóricos de «movimientos de sumo» son etiquetas pedagógicas; 
     document.title=lang==='es'?'Patrones de comunicación difíciles | Español':'対人場面の会話パターンと対処法 | 日本語';
   }
   buttons.forEach(b=>b.addEventListener('click',()=>setLanguage(b.dataset.switchLang)));
-  setLanguage('es');
+  setLanguage('ja');
 })();</script></body>
 </html>
